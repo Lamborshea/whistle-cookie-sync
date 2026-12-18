@@ -1,3 +1,5 @@
+English | [简体中文](./README.zh-CN.md)
+
 # whistle.cookie-sync
 
 A [Whistle](https://github.com/avwo/whistle) plugin that syncs cookies across requests: it captures specified cookies from one kind of request, caches them, and injects the cached values into another kind of request.
